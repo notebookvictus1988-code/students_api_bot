@@ -51,7 +51,7 @@ async def cmd_students(message: types.Message):
     lines = ["Talabalar ro'yxati:\n"]
     for s in students:
         lines.append(
-            f"{s['id']}. {s['first_name']} {s['last_name']} | {s['group_name']} | {s['email']}"
+            f" Talaba | Gruppasi | Email \n  {s['id']}. {s['first_name']} {s['last_name']} | {s['group_name']} | {s['email']}"
         )
 
     await message.answer("\n".join(lines))
